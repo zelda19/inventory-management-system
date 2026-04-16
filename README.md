@@ -6,7 +6,7 @@ Excel-based inventory tracking system with automated alerts and dashboard.
 ## Features
 - Real-time inventory valuation (Unit Price × Quantity)
 - Automated reorder alerts (conditional formatting)
-- Executive dashboard with KPIs
+- Executive dashboard with
 - Visual stock level charts
 
 ## Dashboard Metrics
